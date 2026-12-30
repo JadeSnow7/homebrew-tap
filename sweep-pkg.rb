@@ -1,20 +1,20 @@
 class SweepPkg < Formula
   desc "Multi-environment package diagnostics, guarded operations, link repair and manifests for AI agents"
   homepage "https://github.com/JadeSnow7/SweepPkg"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.4.0/sweep-pkg_0.4.0_darwin_arm64.tar.gz"
-      sha256 "05084ff94a96e8cfecf4c387264880689b9ed28da6456f75f8d0871044f8fbd5"
+      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.5.0/sweep-pkg_0.5.0_darwin_arm64.tar.gz"
+      sha256 "3b89c3180205286e9894e88103579790fc95a00b5051a20189d71407928c14c2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.4.0/sweep-pkg_0.4.0_linux_x86_64.tar.gz"
-      sha256 "6916506e5374401fb45f5da17ece449bdbb7a331dc2e08d8edbaed79449ee693"
+      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.5.0/sweep-pkg_0.5.0_linux_x86_64.tar.gz"
+      sha256 "c996131afce43443631af4e3fbccdba815b036a60b041cbf15ac0b2618e10b6e"
     end
   end
 
@@ -29,5 +29,6 @@ class SweepPkg < Formula
     assert_match '"memory"', shell_output("#{bin}/sweep-pkg memory --top 0 --json")
     assert_match '"env_list"', shell_output("SWEEP_PKG_REGISTRY_PATH=#{testpath}/reg.json #{bin}/sweep-pkg env list --json")
     assert_match '"project_inspect"', shell_output("#{bin}/sweep-pkg project inspect #{testpath} --json")
+    assert_match '"agent_capabilities"', shell_output("#{bin}/sweep-pkg agent capabilities")
   end
 end
