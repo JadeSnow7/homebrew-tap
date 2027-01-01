@@ -1,19 +1,21 @@
 class SweepPkg < Formula
   desc "Multi-environment package diagnostics, guarded operations, link repair and manifests for AI agents"
-  homepage "https://github.com/JadeSnow7/SweepPkg"
+  homepage "https://github.com/JadeSnow7/Sweepkg"
+  # Original Apache-2.0 v0.5.0 binaries were migrated byte for byte to the current repository.
+  # Their version, license and SHA-256 values remain unchanged.
   version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.5.0/sweep-pkg_0.5.0_darwin_arm64.tar.gz"
+      url "https://github.com/JadeSnow7/Sweepkg/releases/download/v0.5.0/sweep-pkg_0.5.0_darwin_arm64.tar.gz"
       sha256 "3b89c3180205286e9894e88103579790fc95a00b5051a20189d71407928c14c2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/JadeSnow7/SweepPkg/releases/download/v0.5.0/sweep-pkg_0.5.0_linux_x86_64.tar.gz"
+      url "https://github.com/JadeSnow7/Sweepkg/releases/download/v0.5.0/sweep-pkg_0.5.0_linux_x86_64.tar.gz"
       sha256 "c996131afce43443631af4e3fbccdba815b036a60b041cbf15ac0b2618e10b6e"
     end
   end
